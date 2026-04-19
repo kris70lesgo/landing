@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 
 const stats = [
   {
@@ -27,19 +27,21 @@ const stats = [
   },
 ];
 
-const fadeUp = {
+const easeOutCubic = [0.22, 1, 0.36, 1] as const;
+
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 20 },
   show: {
     opacity: 1,
     y: 0,
     transition: {
       duration: 0.7,
-      ease: [0.22, 1, 0.36, 1],
+      ease: easeOutCubic,
     },
   },
 };
 
-const staggerCards = {
+const staggerCards: Variants = {
   hidden: {},
   show: {
     transition: {

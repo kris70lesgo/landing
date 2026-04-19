@@ -1,11 +1,17 @@
 import Image from "next/image";
 import BlogInsightsSection from "./components/BlogInsightsSection";
+import FooterSection from "./components/FooterSection";
 import FaqSection from "./components/FaqSection";
 import TestimonialsSection from "./components/TestimonialsSection";
 import TrustSection from "./components/TrustSection";
 
 export default function Home() {
-  const navLinks = ["Home", "About", "Blog", "Reach Us"];
+  const navLinks = [
+    { label: "Home", href: "#" },
+    { label: "About", href: "#trust-section" },
+    { label: "Blog", href: "#blog-section" },
+    { label: "Reach Us", href: "#" },
+  ];
 
   return (
     <>
@@ -42,11 +48,11 @@ export default function Home() {
             <div className="hidden items-center gap-10 md:flex">
               {navLinks.map((link) => (
                 <a
-                  key={link}
-                  href="#"
+                  key={link.label}
+                  href={link.href}
                   className="text-sm text-white transition-opacity hover:opacity-80"
                 >
-                  {link}
+                  {link.label}
                 </a>
               ))}
             </div>
@@ -79,10 +85,15 @@ export default function Home() {
         </div>
       </section>
 
-      <TrustSection />
-      <BlogInsightsSection />
+      <div id="trust-section">
+        <TrustSection />
+      </div>
+      <div id="blog-section">
+        <BlogInsightsSection />
+      </div>
       <FaqSection />
       <TestimonialsSection />
+      <FooterSection />
     </>
   );
 }
