@@ -156,7 +156,7 @@ export default function FooterSection() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-[25%] text-center text-[clamp(5rem,18vw,16rem)] leading-none font-semibold tracking-tight text-[#7A9BDD]/16"
         >
-        coreevolve
+        CoreEvolve
         </p>
     </footer>
   );

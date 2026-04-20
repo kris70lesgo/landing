@@ -31,23 +31,21 @@ export default function Home() {
           <source src="/video.mp4" type="video/mp4" />
         </video>
 
-        <div className="absolute inset-0 z-[1] bg-black/55" aria-hidden="true" />
-
         <div className="relative z-10 flex min-h-screen flex-col">
           <nav className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between px-6 py-6 sm:px-8">
             <a
               href="#"
-              className="flex items-center gap-2.5 text-2xl tracking-tight text-white [font-family:var(--font-instrument-serif)] sm:gap-3 sm:text-3xl"
+              className="flex items-center gap-2.5 text-2xl tracking-tight text-[#1A1A1A] [font-family:var(--font-instrument-serif)] sm:gap-3 sm:text-3xl"
             >
               <Image
                 src="/logo.png"
                 alt="coreevolve logo"
-                width={36}
-                height={36}
-                className="h-8 w-8 object-contain sm:h-9 sm:w-9"
+                width={80}
+                height={80}
+                className="h-20 w-20 object-contain sm:h-13 sm:w-13"
                 priority
               />
-              <span>coreevolve</span>
+              <span className="tracking-[0.02em]">CoreEvolve</span>
             </a>
 
             <div className="hidden items-center gap-10 md:flex">
@@ -55,7 +53,7 @@ export default function Home() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className="text-sm text-white transition-opacity hover:opacity-80"
+                  className="text-sm text-[#1A1A1A] transition-opacity hover:opacity-80"
                 >
                   {link.label}
                 </a>
@@ -76,7 +74,7 @@ export default function Home() {
 
               <button
                 type="button"
-                className="liquid-glass rounded-full px-4 py-2 text-xs text-white transition-transform duration-300 hover:scale-[1.03] sm:px-6 sm:py-2.5 sm:text-sm"
+                className="liquid-glass rounded-full px-4 py-2 text-xs text-[#1A1A1A] transition-transform duration-300 hover:scale-[1.03] sm:px-6 sm:py-2.5 sm:text-sm"
               >
                 Signup
               </button>
@@ -94,7 +92,7 @@ export default function Home() {
                     key={`mobile-${link.label}`}
                     href={link.href}
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="rounded-xl bg-white/5 px-3 py-2 text-center text-[11px] tracking-[0.08em] text-white/90 uppercase transition-colors hover:bg-white/10"
+                    className="rounded-xl bg-white/5 px-3 py-2 text-center text-[11px] tracking-[0.08em] text-[#1A1A1A] uppercase transition-colors hover:bg-white/10"
                   >
                     {link.label}
                   </a>
@@ -103,23 +101,20 @@ export default function Home() {
             ) : null}
           </div>
 
-          <main className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 pt-32 pb-40 text-center">
-            <h1 className="animate-fade-rise max-w-7xl text-5xl leading-[0.95] tracking-[-2.46px] text-white [font-family:var(--font-instrument-serif)] sm:text-7xl md:text-8xl">
+          <main className="relative z-10 flex flex-1 flex-col items-center justify-center px-6 pt-32 pb-58 text-center">
+            <h1 className="animate-fade-rise max-w-7xl text-5xl leading-[0.95] tracking-[-2.46px] text-[#1A1A1A] [font-family:var(--font-instrument-serif)] sm:text-7xl md:text-8xl">
               You Don&rsquo;t Have to Handle It Alone
             </h1>
+          </main>
 
-            <p className="animate-fade-rise-delay mt-8 max-w-2xl text-base leading-relaxed text-white sm:text-lg">
-              Connect with licensed therapists and start real conversations
-              about what you&apos;re going through securely and confidentially.
-            </p>
-
+          <div className="relative z-10 mx-auto flex w-full max-w-7xl justify-center px-6 pb-12 sm:px-8 sm:pb-14">
             <button
               type="button"
-              className="liquid-glass animate-fade-rise-delay-2 mt-12 rounded-full px-14 py-5 text-base text-white transition-transform duration-300 hover:scale-[1.03]"
+              className="liquid-glass animate-fade-rise-delay-2 rounded-full px-14 py-5 text-base text-white transition-transform duration-300 hover:scale-[1.03]"
             >
               Get Started
             </button>
-          </main>
+          </div>
         </div>
       </section>
 

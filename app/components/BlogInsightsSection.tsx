@@ -47,8 +47,12 @@ const posts = [
 
 export default function BlogInsightsSection() {
   return (
-    <section className="min-h-screen bg-[#f7f7f5] p-8 font-sans text-gray-800 md:p-16 lg:p-24">
-      <div className="mx-auto max-w-7xl">
+    <section className="relative min-h-screen overflow-hidden bg-[#f7f7f5] p-8 font-sans text-gray-800 md:p-16 lg:p-24">
+      <div aria-hidden="true" className="watermark watermark--blog">
+        <img src="/logo.png" alt="" className="h-auto w-full object-contain" />
+      </div>
+
+      <div className="relative z-10 mx-auto max-w-7xl">
         <div className="mb-16 flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <div className="space-y-4">
             <span className="text-sm tracking-wide text-gray-400">Blogs</span>

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion, type Variants } from "framer-motion";
 
 const stats = [
@@ -62,10 +63,20 @@ export default function TrustSection() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_14%_9%,rgba(47,127,134,0.24),transparent_37%),radial-gradient(circle_at_86%_12%,rgba(13,43,69,0.48),transparent_43%),radial-gradient(circle_at_72%_80%,rgba(47,127,134,0.16),transparent_44%)]"
+        className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(circle_at_14%_9%,rgba(47,127,134,0.24),transparent_37%),radial-gradient(circle_at_86%_12%,rgba(13,43,69,0.48),transparent_43%),radial-gradient(circle_at_72%_80%,rgba(47,127,134,0.16),transparent_44%)]"
       />
 
-      <div className="relative mx-auto flex w-full max-w-7xl flex-col px-6 pt-10 pb-24 sm:px-8 lg:pt-14 lg:pb-28">
+      <div aria-hidden="true" className="watermark watermark--trust">
+        <Image
+          src="/logo.png"
+          alt=""
+          width={1400}
+          height={1400}
+          className="h-auto w-full object-contain"
+        />
+      </div>
+
+      <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col px-6 pt-10 pb-24 sm:px-8 lg:pt-14 lg:pb-28">
         <motion.header
           variants={fadeUp}
           className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-start"

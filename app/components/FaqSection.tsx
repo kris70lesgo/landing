@@ -6,6 +6,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { Minus, Plus } from "lucide-react";
 
@@ -41,8 +42,18 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-b from-[#0D2B45] to-[#1A1A1A] py-10 font-sans">
-      <div className="mx-auto w-[90%] max-w-[700px]">
+    <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-b from-[#0D2B45] to-[#1A1A1A] py-10 font-sans">
+      <div aria-hidden="true" className="watermark watermark--trust">
+        <Image
+          src="/logo.png"
+          alt=""
+          width={1200}
+          height={1200}
+          className="h-auto w-full object-contain"
+        />
+      </div>
+
+      <div className="relative z-10 mx-auto w-[90%] max-w-[700px]">
         <header className="mb-12 text-center">
           <span className="mb-3 block text-[13px] font-semibold tracking-[0.1em] text-[#C2A96A] opacity-70 uppercase">
             • FAQs
